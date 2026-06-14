@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "mk-boot",
+  "description": "Salesforce client onboarding toolkit — modular skills plus an orchestrator agent to scaffold or clone the SF project, authenticate orgs with the sf CLI, and set up GitHub, Jira (Atlassian MCP), and NotebookLM.",
+  "author": {
+    "name": "microampere"
+  },
+  "homepage": "https://github.com/microampere/mk-plugins-sf-dev",
+  "repository": "https://github.com/microampere/mk-plugins-sf-dev",
+  "keywords": [
+    "salesforce",
+    "sf-cli",
+    "onboarding",
+    "github",
+    "jira",
+    "atlassian",
+    "notebooklm",
+    "mcp",
+    "powershell",
+    "windows"
+  ]
+}

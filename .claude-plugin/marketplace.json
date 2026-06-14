@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "mk-tools",
+  "owner": {
+    "name": "microampere"
+  },
+  "description": "Internal Salesforce consulting toolkit. Add this marketplace once, then install the plugins you want.",
+  "plugins": [
+    {
+      "name": "mk-boot",
+      "source": "./plugins/mk-boot",
+      "description": "Salesforce client onboarding toolkit: scaffold or clone the SF project, authenticate orgs, and wire up GitHub, Jira (Atlassian MCP), and NotebookLM end to end.",
+      "category": "productivity",
+      "keywords": ["salesforce", "onboarding", "sf-cli", "github", "jira", "notebooklm", "mcp"]
+    }
+  ]
+}

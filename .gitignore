@@ -1,0 +1,25 @@
+# mk-boot marketplace repo — ignore local/dev artifacts.
+# NOTE: This .gitignore protects the *plugin source* repo. Client projects get
+# their own .gitignore (managed by the client-config-write / github-create-push
+# skills), which is where .client-config.json is ignored on the user's machine.
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Editor / tooling
+.vscode/
+.idea/
+*.swp
+
+# Node (only if tooling is added later)
+node_modules/
+npm-debug.log*
+
+# Safety net: never commit a client config or its backup if one is ever created here
+.client-config.json
+.client-config.json.bak
+*.client-config.json.bak
